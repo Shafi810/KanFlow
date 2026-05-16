@@ -2,6 +2,9 @@
 
 KanFlow is a high-performance, dark-aesthetic Kanban Board designed for modern workflow management. Built using **React 18**, **Vite**, and **Tailwind CSS v4**, it offers micro-interactions, smooth animations via **Framer Motion**, dynamic metrics filtering, and native keyboard shortcuts to deliver a desktop-grade user experience in the browser.
 
+## 📸 Preview
+![SkyCast Preview](./public/kanban.png)
+
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss_v4-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
